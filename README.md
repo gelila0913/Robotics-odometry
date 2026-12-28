@@ -12,10 +12,10 @@
 ## Running Experiments
 
 ### RKO-LIO
-![RKO-LIO Running](docs/images/rko_lio_running.png)
+<img width="1404" height="864" alt="image" src="https://github.com/user-attachments/assets/b92d9ce4-2c2c-4a97-a6fc-6d101c8a3f81" />
 
 ### Point-LIO
-![Point-LIO Running](docs/images/point_lio_running.png)
+<img width="1368" height="859" alt="image" src="https://github.com/user-attachments/assets/ab0aeccb-890f-42f2-9364-2331c36578fc" />
 
 ---
 

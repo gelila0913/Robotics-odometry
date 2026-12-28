@@ -1,0 +1,22 @@
+# ROS 2 build files
+build/
+install/
+log/
+
+# Large datasets
+datasets/
+
+# Generated experiment outputs
+results/
+diagnostics/
+evaluation/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# IDE and environment
+.vscode/
+.idea/
+.env

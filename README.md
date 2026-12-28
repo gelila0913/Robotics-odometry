@@ -12,9 +12,12 @@
 ## Running Experiments
 
 ### RKO-LIO
-<img width="1404" height="864" alt="image" src="https://github.com/user-attachments/assets/b92d9ce4-2c2c-4a97-a6fc-6d101c8a3f81" />
+<img width="1213" height="937" alt="image" src="https://github.com/user-attachments/assets/2b1bef93-b354-4c5b-9e39-3e6dd0d272ae" />
+
 
 ### Point-LIO
+<img width="1404" height="864" alt="image" src="https://github.com/user-attachments/assets/b92d9ce4-2c2c-4a97-a6fc-6d101c8a3f81" />
+
 <img width="1368" height="859" alt="image" src="https://github.com/user-attachments/assets/ab0aeccb-890f-42f2-9364-2331c36578fc" />
 
 ---

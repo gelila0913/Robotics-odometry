@@ -3,6 +3,25 @@
 **Introduction to Robotics and Intelligent Systems — Odometry Assignment**
 
 **Combination 11 | LiDAR-Based Odometry**
+# LiDAR-Inertial Odometry: RKO-LIO vs Point-LIO
+
+**Introduction to Robotics and Intelligent Systems — Odometry Assignment**
+
+**Combination 11 | RKO-LIO + Point-LIO**
+
+## Running Experiments
+
+### RKO-LIO
+![RKO-LIO Running](docs/images/rko_lio_running.png)
+
+### Point-LIO
+![Point-LIO Running](docs/images/point_lio_running.png)
+
+---
+
+## Project Overview
+
+This project implements and evaluates two LiDAR-Inertial Odometry (LIO) methods, RKO-LIO and Point-LIO, using real-world sensor data from the Oxford Spires dataset.
 
 This project implements and evaluates two LiDAR-Inertial Odometry (LIO) methods, **RKO-LIO** and **Point-LIO**, using real-world sensor data from the Oxford Spires dataset.
 
